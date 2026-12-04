@@ -737,7 +737,7 @@ function get_variables_documents()
     return $variables;
 }
 
-function get_documents_certificates(string $type = null): array
+function get_documents_certificates(?string $type = null): array
 {
     global $wpdb;
     // Define el nombre de la tabla de forma segura

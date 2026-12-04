@@ -396,7 +396,7 @@ function squuad_cert_find_existing_certificate(string $type, string $name, strin
 }
 
 // Plugin B: mi-plugin-receptor.php
-function create_certificate_edusystem_callback($type, $name, $program = '', $template_id, $student, $emission_date, $expiration_date = null, $enrollment_id = null)
+function create_certificate_edusystem_callback($type, $name, $program, $template_id, $student, $emission_date, $expiration_date = null, $enrollment_id = null)
 {
     global $wpdb;
     $table_certificates = $wpdb->prefix . 'certificates';
